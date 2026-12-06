@@ -106,6 +106,7 @@ The group includes built-in AI capabilities essential for Generative AI applicat
 | AWS DataZone                       | Amazon                                     | Cloud         | –                                                           | [aws.amazon.com](https://aws.amazon.com/datazone)                         | ❌           | ✔️                        | ✔️                             | ❌                     | ✔️              | ✔️                     | ✔️         |
 | Google Cloud Dataplex              | Google                                     | Cloud         | –                                                           | [cloud.google.com](https://cloud.google.com/dataplex)                     | ❌           | ✔️                        | ✔️                             | ❌                     | ✔️              | ✔️                     | ✔️         |
 | Microsoft Purview                  | Microsoft                                  | Cloud         | –                                                           | [azure.microsoft.com](https://azure.microsoft.com/en-us/products/purview) | ❌           | ✔️                        | ✔️                             | ❌                     | ✔️              | ✔️                     | ✔️         |
+| [SpecStream](https://specstream.ai/data) | Live web data engine with 887M+ public register entity pages across 38 official registers, 201 CC BY 4.0 open datasets, and Search and Extract APIs. | REST / MCP | API Key ($2 free credit) |
 
 
 ### Semantic Translation & Business Glossaries
